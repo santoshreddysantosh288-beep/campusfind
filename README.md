@@ -104,3 +104,5 @@ The local seed command creates ten sample items and development accounts. It int
 ## Academic integrity / report
 
 This is a starter implementation. Run it, inspect the code, make it your own, test every feature, and be ready to explain it in the individual viva. Disclose AI assistance as required by your faculty. Do not claim tests passed until you have run them. Use the supplied Sai University report template and fill it with actual screenshots, architecture, test outcomes, deployment URL and references.
+
+The report PDF, editable DOCX, and source diagrams are in the report directory. The draft leaves identity and signature fields blank and marks the Postman cases as pending for the student to execute. Add screenshots from your own session and record the actual test results before final submission.
