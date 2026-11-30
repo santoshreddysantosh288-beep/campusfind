@@ -43,6 +43,7 @@ app.use('/api/auth', rateLimit({ windowMs: 15 * 60 * 1000, limit: 30 }), authRou
 app.use('/api/items', itemRoutes);
 app.use('/api/claims', claimRoutes);
 app.use('/api/dashboard', dashboardRoutes);
+app.use('/api/admin/unlock', rateLimit({ windowMs: 15 * 60 * 1000, limit: 8, standardHeaders: 'draft-7', legacyHeaders: false }));
 app.use('/api/admin', adminRoutes);
 app.get('/api/health', (req, res) => res.json({ status: 'ok', app: 'CampusFind' }));
 app.use('/uploads', express.static(path.resolve('uploads')));

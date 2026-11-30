@@ -8,7 +8,8 @@
 | Keyword, category, location and type filters | `GET /api/items`, `exploreView()` |
 | Claim submit/review/approve/reject/status | `routes/items.js`, `routes/claims.js` |
 | Personal listings and claims dashboard | `routes/dashboard.js`, `dashboardView()` |
-| Admin management and statistics | `routes/admin.js`, `adminView()` |
+| Passcode-gated admin dashboard: statistics, listing moderation, item status, claim review and student account suspension | `routes/admin.js`, `middleware/auth.js`, `adminView()`; passcode stored in server environment, short-lived HttpOnly session |
+| Persistent listing image storage | Cloudinary upload stream in `routes/items.js`; local disk fallback for development |
 | MongoDB CRUD | Mongoose models and Express routes |
 | Additional feature | date sorting and possible duplicate suggestions |
 | At least 10 sample items | `src/seed.js` |
